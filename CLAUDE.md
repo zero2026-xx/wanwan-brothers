@@ -26,7 +26,7 @@
 
 ## よく使うコマンド
 
-- ローカル確認: `python -m http.server 8000` → `http://localhost:8000` を開く
+- ローカル確認: `npx http-server -p 8000` → `http://localhost:8000` を開く
 - Git: `git add` / `git commit` / `git push`
 
 ## 注意事項

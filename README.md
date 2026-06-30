@@ -41,8 +41,8 @@
 ビルド不要の静的サイトなので、ブラウザで `index.html` を直接開くか、簡易サーバーを立てて確認します。
 
 ```bash
-# 簡易サーバーの例（Python が入っている環境であれば）
-python -m http.server 8000
+# 簡易サーバーの例（Node.js が入っている環境であれば）
+npx http-server -p 8000
 # ブラウザで http://localhost:8000 を開く
 ```
 

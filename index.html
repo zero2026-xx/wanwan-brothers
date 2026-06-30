@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>犬ゲーム - わんわんブラザーズ</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container">
+    <h1>わんわんブラザーズ</h1>
+    <div id="canvas-wrapper">
+      <canvas id="game-canvas" width="800" height="400"></canvas>
+      <div id="overlay" class="hidden">
+        <h2 id="overlay-title"></h2>
+        <button id="restart-btn">もう一度遊ぶ</button>
+      </div>
+      <div id="touch-controls">
+        <button id="btn-left" class="touch-btn" aria-label="左へ移動">◀</button>
+        <button id="btn-jump" class="touch-btn" aria-label="ジャンプ">▲</button>
+        <button id="btn-right" class="touch-btn" aria-label="右へ移動">▶</button>
+      </div>
+    </div>
+    <div id="hud">
+      <span id="score">スコア: 0</span>
+      <span id="lives">ライフ: 3</span>
+    </div>
+    <p id="instructions">矢印キー / A・D で移動、スペースキー / ↑ でジャンプ</p>
+  </div>
+  <script src="js/game.js"></script>
+</body>
+</html>
